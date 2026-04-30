@@ -1,0 +1,33 @@
+<!DOCTYPE html>
+<html>
+<head>
+  <title>Rewards Promo</title>
+</head>
+<body style="font-family: Arial; text-align:center; padding-top:50px;">
+
+  <h1>🎉 Rewards System 🎉</h1>
+  <p>Scan success! Click below to reveal your points:</p>
+
+  <button onclick="giveReward()" style="font-size:20px; padding:10px 20px;">
+    Claim Reward
+  </button>
+
+  <h2 id="result"></h2>
+
+  <script>
+    function giveReward() {
+      let rand = Math.random();
+      let reward;
+
+      if (rand < 0.5) reward = 5;
+      else if (rand < 0.8) reward = 10;
+      else if (rand < 0.95) reward = 25;
+      else reward = 100;
+
+      document.getElementById("result").innerHTML =
+        "You earned " + reward + " points!";
+    }
+  </script>
+
+</body>
+</html>
